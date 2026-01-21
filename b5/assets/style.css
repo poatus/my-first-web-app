@@ -1,0 +1,179 @@
+
+:root{
+    --color-primary: #00adb0;
+    --color-primary-300: #00c2c5;
+}
+
+/* RESET CSS */
+body{
+    margin: 0;
+}
+*:not(i){
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+table, th, td, tr{
+    border: 1px solid #222;
+}
+table{
+    border-spacing: 0;
+    border-collapse:collapse
+}
+.bg-gray-400{
+    background-color: rgb(196, 196, 196);
+}
+.bg-white{
+    background-color: white;
+}
+.bg-primary{
+    background-color: var(--color-primary, '#00adb0');
+}
+.bg-primary-300{
+    background-color: var(--color-primary-300, '#00adb0');
+}
+
+.text-primary{
+    color: var(--color-primary, '#00adb0');
+}
+.text-white{
+    color: white;
+}
+.text-center{
+    text-align: center;
+}
+
+.font-bold{
+    font-weight: 700;
+}
+.font-semibold{
+    font-weight: 500;
+}
+.my-0{
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.px-0{
+    padding-left: 0;
+    padding-right: 0;
+}
+.py-0{
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.py-3{
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+.text-sm{
+    font-size: 13px;
+}
+.rounded-sm{
+    border-radius: 4px;
+}
+.rounded{
+    border-radius: 6px;
+}
+.rounded-lg{
+    border-radius: 8px;
+}
+.rounded-xl{
+    border-radius: 10px;
+}
+.list-style-type-none{
+    list-style-type: none;
+}
+.text-decoration-none{
+    text-decoration: none;
+}
+/* POSITION */
+.static{
+    position: static;
+}
+.relative{
+    position: relative;
+}
+.absolute{
+    position: absolute;
+}
+.fixed{
+    position: fixed;
+}
+.sticky{
+    position: sticky;
+}
+/* CUSTOM CSS */
+.promote-image{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+/* HEADER */
+.nav-list{
+    padding: 0;
+    /* bỏ kiểu list để không còn marker ở thẻ li */
+    list-style-type: none;
+}
+
+.nav-link{
+    color: black;
+    /* thay đổi phần gạch chữ */
+    text-decoration: none;
+    padding: 12px 20px;
+    display: block;
+}
+.nav-link.active{
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.header-btn{
+    padding: 12px 16px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+.parent-block{
+	width:350px;
+	height:400px;
+	background-color:blueviolet;
+}
+.my-demo-block {
+	width:150px;
+	height:200px;
+	background-color:cadetblue;
+	top: 100px;
+	left: 100px;
+}
+.container{
+    width: 90vw;
+    max-width: 1440px; 
+    margin:0 auto ;
+}
+.px-0{
+    padding-right: 0 !important ;
+    padding-left: 0 !important;
+}
+.card-dd {
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+.mb-3 {
+    margin-bottom: 1rem;
+}
+.mb-3 {
+    margin-bottom: 1rem !important;
+}
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: #fff;
+    background-clip: border-box;
+    border: 1px solid rgba(0, 0, 0, .125);
+    border-radius: .25rem;
+}
+.card-img-top{
+    
+}
+
